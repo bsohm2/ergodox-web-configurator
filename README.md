@@ -1,6 +1,27 @@
 # ErgoDox Infinity Web Configurator
 
 A web-based keymap editor for the ErgoDox Infinity keyboard that allows real-time editing and flashing without command-line tools.
+n## About This Project
+
+This is a **visual keymap editor GUI** that makes it easy to customize your ErgoDox Infinity without needing the QMK CLI or C knowledge.
+
+**Problem it solves:**
+- QMK command-line workflow is intimidating for non-developers
+- Editing C keymap files is error-prone
+- No visual feedback while editing
+- Flashing requires dfu-util knowledge
+
+**Solution:**
+- Drag-and-drop or click-to-edit keymap interface
+- Real-time visual preview of all layers
+- One-click build and flash
+- Save/load profiles locally
+
+**Best for:** Users who want to customize their ErgoDox Infinity without command-line tools.
+
+**Status:** In active development (Phase 1 - MVP foundation)
+
+**Related:** See ergodox-firmware for the base QMK firmware that this tool configures.
 
 ## Overview
 
